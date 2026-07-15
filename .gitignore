@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Project specific
+claims.db
+/tmp/
+*.index
+metadata.json
+
+# PDFs (Optional: only if you want to keep repo clean, but prompt asked for synthetic data)
+# data/sample_bills/*.pdf
+# data/sample_policies/*.pdf
+powershell.bat         
